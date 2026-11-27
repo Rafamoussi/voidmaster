@@ -1,0 +1,19 @@
+{% extends 'layout/base_menu.html' %}
+{% block titulo_aba %}Dashboard — VOID{% endblock %}
+{% block conteudo %}
+  <section class="hero-void">
+    <div class="hero-void__content">
+      <p class="brand-tag mb-2">UNDERGROUND MANAGEMENT</p>
+      <h1 class="display-4 fw-bold mb-2">VOID</h1>
+      <p class="mb-0">Gerenciamento de uma loja alternativa · Y2K / Grunge / Vintage / Dark Goth</p>
+    </div>
+  </section>
+  <h2 class="page-title mb-3">Painel de controle</h2>
+  <p class="text-body-secondary">Os totais abaixo vêm diretamente das tabelas do banco MySQL <code>gestao</code>.</p>
+  <div class="row g-3">
+    <div class="col-md-4"><div class="card h-100"><div class="card-body text-center"><div class="display-4 fw-bold">{{ total_perfis }}</div><p class="text-body-secondary mb-0">Perfis</p><a href="{{ url_for('listar_perfis') }}" class="stretched-link" aria-label="Listar perfis"></a></div></div></div>
+    <div class="col-md-4"><div class="card h-100"><div class="card-body text-center"><div class="display-4 fw-bold">{{ total_usuarios }}</div><p class="text-body-secondary mb-0">Usuários</p></div></div></div>
+    <div class="col-md-4"><div class="card h-100"><div class="card-body text-center"><div class="display-4 fw-bold">{{ total_produtos }}</div><p class="text-body-secondary mb-0">Produtos</p></div></div></div>
+  </div>
+  <p class="small text-body-secondary mt-4">Aula 12: apenas a listagem e o cadastro de perfis estão implementados. Os próximos módulos serão construídos nas aulas seguintes.</p>
+{% endblock %}
